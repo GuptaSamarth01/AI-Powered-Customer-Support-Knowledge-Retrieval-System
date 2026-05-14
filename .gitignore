@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environment
+venv/
+.env
+
+# Logs
+logs/
+*.log
+
+# Uploaded Files
+uploads/
+
+# Vector Store
+vector_store/
+
+# IDE
+.vscode/
+.idea/
+
+# OS Files
+.DS_Store
+
+# Model Cache
+.cache/
